@@ -1,4 +1,4 @@
-# Outlier Hunter for YouTube
+# Outlier Hunter
 
 *Formerly called Popular Recently for YouTube.*
 
