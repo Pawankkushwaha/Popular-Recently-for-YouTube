@@ -1,10 +1,12 @@
-# Popular Recently for YouTube
+# Outlier Hunter for YouTube
+
+*Formerly called Popular Recently for YouTube.*
 
 A Chrome extension that shows creators what's actually popular *recently* on any YouTube channel videos, its Shorts, not just its all-time greatest hits, and turns that data into research an AI tool can use. 
 
 ## Try it
 
-- **Chrome Web Store:** link coming soon. 
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/popular-recently-for-yout/nphahjnjpaijlboednofolnnmfkplomh (the store listing still shows the old name, "Popular Recently for YouTube", until the renamed update is approved)
 - **Website:** https://popularrecently.netlify.app
 
 ## The problem
@@ -13,7 +15,7 @@ YouTube's own "Popular" sort is all-time only. For a channel that's been active 
 
 ## What it does
 
-Popular Recently re-sorts a channel's real video grid (Videos tab or Shorts tab) by view count within a time window you choose, from 1 month up to all-time, directly inside YouTube's own page. It also scans a channel, a single video, or a whole playlist and exports the real data (views, dates, likes, transcripts, thumbnails) so you can study it or hand it to an AI tool. No login, no YouTube Data API key, ever.
+Outlier Hunter re-sorts a channel's real video grid (Videos tab or Shorts tab) by view count within a time window you choose, from 1 month up to all-time, directly inside YouTube's own page. It also scans a channel, a single video, or a whole playlist and exports the real data (views, dates, likes, transcripts, thumbnails) so you can study it or hand it to an AI tool. No login, no YouTube Data API key, ever.
 
 ## Features (How it help content creators)
 
